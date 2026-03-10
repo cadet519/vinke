@@ -1,0 +1,81 @@
+body{
+font-family: Arial;
+margin:0;
+background:#d146ec;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:100px;
+background:#111827;
+}
+
+nav a{
+margin:10px;
+color:white;
+text-decoration:none;
+}
+
+.hero{
+text-align:center;
+padding:80px;
+background:linear-gradient(45deg,#1e3a8a,#0729c2);
+}
+
+section{
+padding:50px;
+max-width:900px;
+margin:auto;
+}
+
+.skill{
+margin:20px 0;
+}
+
+.bar{
+background:#333;
+height:10px;
+border-radius:5px;
+}
+
+.bar span{
+display:block;
+height:10px;
+background:#22c55e;
+}
+
+.project{
+background:#7af804;
+padding:20px;
+margin:20px 0;
+border-radius:10px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+}
+
+input, textarea{
+margin:10px 0;
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:10px;
+background:#22c55e;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
